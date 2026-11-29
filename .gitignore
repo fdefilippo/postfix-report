@@ -18,3 +18,9 @@
 /bin/
 /dist/
 /review/
+
+# Local agent/tooling state (kept on disk, not versioned)
+/.codex/
+/.claude/
+/.beads/
+/.cursor/
